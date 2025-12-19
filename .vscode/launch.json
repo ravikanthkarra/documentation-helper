@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [{
+        "name": "Streamlit: Run current file",
+        "type": "debugpy",
+        "request": "launch",
+        "module": "streamlit",
+        "args": [
+            "run",
+            "main.py",
+            "--server.port",
+            "8501" // Optional: specify a port
+        ],
+        "cwd": "/Users/ravikanthkarra/Documents/Py/PromptEngineering/langchain-learnings/documentation-helper",
+        "justMyCode": true,
+    }    
+    ]
+}
